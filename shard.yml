@@ -1,0 +1,10 @@
+name: ara4935
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Functional Ceramics Planner — Local functional ceramics planner with goals, tasks, deadlines and on-device reminders (ARA 4935, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4935:
+    main: src/main.cr
